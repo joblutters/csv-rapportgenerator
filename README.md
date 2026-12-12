@@ -31,6 +31,8 @@ Totaal leasebedrag per status:
 ```
 
 ## Gebruik
+Start het script vanuit de projectmap (`csv-rapportgenerator`), anders wordt `data/aanvragen.csv` niet gevonden.
+
 Windows:
 ```
 py rapport.py

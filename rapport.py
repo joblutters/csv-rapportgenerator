@@ -3,7 +3,7 @@ from pathlib import Path
 path = Path('data/aanvragen.csv')
 
 try:
-    contents = path.read_text()
+    contents = path.read_text(encoding='utf-8')
 except FileNotFoundError:
     print(f"Bestand met aanvragen niet gevonden: {path}")
 else: 
