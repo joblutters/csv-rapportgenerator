@@ -25,9 +25,9 @@ Aantal per status:
   afgewezen: 4
 
 Totaal leasebedrag per status:
-  goedgekeurd: € 348300
-  in behandeling: € 167100
-  afgewezen: € 137300
+  goedgekeurd: € 348.300
+  in behandeling: € 167.100
+  afgewezen: € 137.300
 ```
 
 ## Gebruik

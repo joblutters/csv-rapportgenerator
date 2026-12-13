@@ -38,7 +38,8 @@ else:
 
     rapport += "\nTotaal leasebedrag per status:\n"
     for status, bedrag in totaal_bedrag.items():
-        rapport += f"  {status}: € {bedrag}\n"
+        bedrag_tekst = f"{bedrag:,}".replace(',', '.')
+        rapport += f"  {status}: € {bedrag_tekst}\n"
 
     print(rapport)
     path_rapport = Path('rapport.txt')
