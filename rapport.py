@@ -1,6 +1,8 @@
+"""Turn a CSV file of lease applications into a summary report."""
+
 from pathlib import Path
 
-path = Path('data/aanvragen.csv')
+path = Path(__file__).parent / 'data' / 'aanvragen.csv'
 
 try:
     contents = path.read_text(encoding='utf-8')

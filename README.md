@@ -31,7 +31,7 @@ Totaal leasebedrag per status:
 ```
 
 ## Gebruik
-Start het script vanuit de projectmap (`csv-rapportgenerator`), anders wordt `data/aanvragen.csv` niet gevonden.
+Je kunt het script vanuit elke map starten: het pad naar `data/aanvragen.csv` wordt bepaald ten opzichte van `rapport.py` zelf. `rapport.txt` komt in de map waar je het script start.
 
 Windows:
 ```
